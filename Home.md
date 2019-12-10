@@ -1,6 +1,6 @@
 # Welcome to the Roast to Roast wiki!
 1. [Project Abstract](https://github.com/SquaredSee/coffee-map/wiki/Project-Abstract)
-2. [Project Description]
+2. [Project Description](https://github.com/SquaredSee/coffee-map/wiki/Project-Description)
 3. [User Stories & Design Diagrams](https://github.com/SquaredSee/coffee-map/wiki/User-Stories-&-Design-Diagrams)
 4. [Project Tasks & Timeline](https://github.com/SquaredSee/coffee-map/wiki/Project-Tasks-&-Timeline)
 5. [PPT Slideshow](https://github.com/SquaredSee/coffee-map/wiki/PPT-Slideshow)
