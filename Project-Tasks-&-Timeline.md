@@ -57,3 +57,10 @@
 - Create a color scheme (B/C)
 - Create a logo (B/C)
 - Create a better name (B/C)
+
+# Timeline
+1. Choose Tool Sets
+2. Generate the Branding
+3. Research & Code back end
+4. Research & Code UI
+5. Launch App in Beta
