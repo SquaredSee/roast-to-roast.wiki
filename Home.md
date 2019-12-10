@@ -1,11 +1,10 @@
 # Welcome to the Roast to Roast wiki!
-1. Project Abstract
-2. Project Description
-3. User Stories & Design Diagrams
-4. Project Tasks & Timeline
-5. ABET Concerns Essay (Optional)
-6. PPT Slideshow
-7. Self-Assessment Essays
-8. Professional Biographies
-9. Budget
-10. Appendix
+1. [Project Abstract](https://github.com/SquaredSee/coffee-map/wiki/Project-Abstract)
+2. [Project Description]
+3. [User Stories & Design Diagrams](https://github.com/SquaredSee/coffee-map/wiki/User-Stories-&-Design-Diagrams)
+4. [Project Tasks & Timeline](https://github.com/SquaredSee/coffee-map/wiki/Project-Tasks-&-Timeline)
+5. [PPT Slideshow](https://github.com/SquaredSee/coffee-map/wiki/PPT-Slideshow)
+6. [Self-Assessment Essays](https://github.com/SquaredSee/coffee-map/wiki/Self-Assessment-Essays)
+7. [Professional Biographies](https://github.com/SquaredSee/coffee-map/wiki/Professional-Biographies)
+8. [Budget](https://github.com/SquaredSee/coffee-map/wiki/Budget)
+9. [Appendix](https://github.com/SquaredSee/coffee-map/wiki/Appendix)
