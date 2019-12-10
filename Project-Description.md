@@ -4,12 +4,10 @@
 ### Colton Crouch
 * email: colton.crouch96@gmail.com
 * email: crouchcw@mail.uc.edu
-
 ### Brian Rutherford
 * email: Brian.Rutherford45@outlook.com
 * email: rutherbm@mail.uc.edu
-
-## Advisor: Nan Niu
+### Advisor: Nan Niu
 
 ## Project background description
 We want to create an application for iPhone/Android and a website around Coffee and Coffee Shops/Roasters. Brian has been a barista at a couple of different shops and frequents different shops/roasters in Cincinnati and when he travels. We wanted to create a one-stop app for the coffee enthusiast and novice alike! A big problem we have faced when traveling is trying to find local roasters to go visit - we want this to be an easy way to find the most popular roasters and their locations or shops they're sold at. On top of that, we want to add functionality for the user to track their coffee tasting with the help of a log and also give the user brewing tips for those who want to brew at home.
