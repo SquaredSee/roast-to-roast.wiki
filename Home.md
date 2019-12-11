@@ -1,3 +1,5 @@
+![alt text](https://github.com/SquaredSee/roast-to-roast/blob/master/Class_Assignments/Logo_Name_map.png)
+
 # Welcome to the Roast to Roast wiki!
 ### Find Coffee you love, track your taste, and master your brew
 1. [Project Abstract](https://github.com/SquaredSee/coffee-map/wiki/Project-Abstract)
