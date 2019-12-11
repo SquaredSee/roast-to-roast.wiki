@@ -1,4 +1,5 @@
 # Welcome to the Roast to Roast wiki!
+### Find Coffee you love, track your taste, and master your brew
 1. [Project Abstract](https://github.com/SquaredSee/coffee-map/wiki/Project-Abstract)
 2. [Project Description](https://github.com/SquaredSee/coffee-map/wiki/Project-Description)
 3. [User Stories & Design Diagrams](https://github.com/SquaredSee/coffee-map/wiki/User-Stories-&-Design-Diagrams)
