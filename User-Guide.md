@@ -11,7 +11,7 @@
 
 ### In App ability
 The center navigation button represented by the dropped pin is where Find is housed. This is the landing page for our app, it is the most important component to the concept of Roast to Roast! In the top navigation bar, there is a search function. This allows you to type your zip code in or use your current location to populate results nearby.
-
+<img src=""></img>
 
 
 # Using Taste
