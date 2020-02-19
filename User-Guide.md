@@ -1,4 +1,4 @@
-<img src=""></img>
+<img src="https://github.com/SquaredSee/roast-to-roast/blob/develop/Class_Assignments/User_guide.png"></img>
 # Getting Started
 - [Using Find](#using-find)
 - [Using Taste](#using-taste)
